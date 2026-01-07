@@ -1,0 +1,28 @@
+{
+  "name": "ai-powered-email-template-generator",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/1Mohitpl/AI-Powered-Email-Template-Generator#readme",
+  "bugs": {
+    "url": "https://github.com/1Mohitpl/AI-Powered-Email-Template-Generator/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/1Mohitpl/AI-Powered-Email-Template-Generator.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon src/app.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
