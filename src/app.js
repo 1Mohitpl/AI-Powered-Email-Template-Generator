@@ -1,12 +1,13 @@
-const express = require("express");
+const express = require ("express");
+const emailRoutes  = require ("./Routes/emailroutes");
+const {serverConfig} = require("./Config")
+
+
 const app = express();
+app.use(express.json());
 
-const { serviceConfig } = require("./Config");
+app.use("/api/email", emailRoutes);
 
-app.get("/", (req, res) => {
-  res.send("Hello World!");
-});
-
-app.listen(serviceConfig.PORT, () => {
-  console.log(`🚀 Example app listening on port ${serviceConfig.PORT}`);
+app.listen(serverConfig.PORT, () => {
+  console.log(`🚀 Server running on port ${serverConfig.PORT}`);
 });
