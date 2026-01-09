@@ -1,6 +1,6 @@
-import { generateEmailTemplate } from "../services/emailService.js";
+const {generateEmailTemplate} = require ("../services/emailService.js");
 
-export const generateEmail = async (req, res) => {
+const generateEmail = async (req, res) => {
   try {
     const { purpose, recipient_name, tone } = req.body;
 
@@ -24,3 +24,7 @@ export const generateEmail = async (req, res) => {
     });
   }
 };
+
+module.exports =  {
+  generateEmail
+}

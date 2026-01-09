@@ -1,12 +1,12 @@
-import Cohere from "cohere-ai";
-import { performance } from "perf_hooks";
-import { getResponseTime } from "../utils/timeLogger.js";
+const cohere = require("cohere-ai");
+const performance = require("perf_hooks");
+const {getResponseTime} = require ("../utils/timeLogger.js");
 
-const cohere = new Cohere({
-  apiKey: process.env.COHERE_API_KEY
-});
+// const cohere = new Cohere({
+//   apiKey: process.env.COHERE_API_KEY
+// });
 
-export const generateEmailTemplate = async ({
+ const generateEmailTemplate = async ({
   purpose,
   recipient_name,
   tone
@@ -40,3 +40,7 @@ Constraints:
     response_time_ms: getResponseTime(startTime, endTime)
   };
 };
+
+module.exports =  {
+  generateEmailTemplate
+}

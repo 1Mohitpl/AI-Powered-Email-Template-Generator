@@ -1,3 +1,7 @@
-export const getResponseTime = (start, end) => {
+const getResponseTime = (start, end) => {
   return Math.round(end - start);
 };
+
+module.exports =  {
+  getResponseTime
+}
